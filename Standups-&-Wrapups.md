@@ -6,6 +6,9 @@ Tijdens de standup hebben Suus en ik met de studenten besproken waar ze mee bezi
 # Vrijdag Wrapup - 30 september 2022
 
 # Maandag Standup - 3 oktober 2022
+
+Tijdens de standup maandag heb ik een met een klein groepje besproken hoe het ging en of ze ergens tegen aanliepen. De meesten waren begonnen met coderen en eentje was nog niet begonnen met coderen en loopt een beetje achter. iemand had een kalender gemaakt voor OBA maar nog niet op de juiste positie weten te zetten.
+
 # Woensdag Standup - 5 oktober 2022
 # Vrijdag Wrapup - 7 oktober 2022
 # Maandag Standup- 10 oktober 2022

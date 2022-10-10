@@ -12,5 +12,8 @@ Tijdens de standup maandag heb ik een met een klein groepje besproken hoe het gi
 # Woensdag Standup - 5 oktober 2022
 # Vrijdag Wrapup - 7 oktober 2022
 # Maandag Standup- 10 oktober 2022
+
+Ik heb maandag een standup gehouden met de meeste mensen van OBA die aanwezig waren. Ik heb per squad gevraagd naar de voortgang van het project en of ze ergens tegen aanlopen. Omdat de eerstejaars ook nog een deeltaak kregen over grid waar ze aan moesten werken zijn de meeste mensen nog niet heel ver met het project van OBA. Ze hebben nog een week de tijd om aan het project van OBA te werken.
+
 # Woensdag Standup - 12 oktober 2022
 # Vrijdag Wrapup- 14 oktober 2022

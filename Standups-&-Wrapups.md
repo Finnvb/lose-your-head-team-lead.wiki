@@ -16,4 +16,9 @@ Tijdens de standup maandag heb ik een met een klein groepje besproken hoe het gi
 Ik heb maandag een standup gehouden met de meeste mensen van OBA die aanwezig waren. Ik heb per squad gevraagd naar de voortgang van het project en of ze ergens tegen aanlopen. Omdat de eerstejaars ook nog een deeltaak kregen over grid waar ze aan moesten werken zijn de meeste mensen nog niet heel ver met het project van OBA. Ze hebben nog een week de tijd om aan het project van OBA te werken.
 
 # Woensdag Standup - 12 oktober 2022
+
 # Vrijdag Wrapup- 14 oktober 2022
+
+Vandaag kwamen de opdrachtgevers van OBA langs om te kijken naar het eindresultaat van de eerstejaarsstudenten. We hadden de pingpong ruimte overgenomen en daar alle laptops klaargezet in een cirkel zodat de studenten konden laten zien wat ze hebben gebouwd. De opdrachtgevers gingen bij elke student langs om te kijken wat ze hadden gebouwd. Bij iedereen waren ze enthousiast over het eindresultaat. 
+
+Daarna hebben we een kleine pauze genomen en zijn we met zijn allen gaan kijken naar de project board om nieuwe user stories toe te voegen. Samen met de  opdrachtgevers hebben we gekeken wat de nieuwe user stories precies inhielden en hebben de studenten een nieuwe user stort uitgekozen om aan te gaan werken.

@@ -17,8 +17,13 @@ Ik heb maandag een standup gehouden met de meeste mensen van OBA die aanwezig wa
 
 # Woensdag Standup - 12 oktober 2022
 
-# Vrijdag Wrapup- 14 oktober 2022
+# Vrijdag Wrapup - 14 oktober 2022
 
 Vandaag kwamen de opdrachtgevers van OBA langs om te kijken naar het eindresultaat van de eerstejaarsstudenten. We hadden de pingpong ruimte overgenomen en daar alle laptops klaargezet in een cirkel zodat de studenten konden laten zien wat ze hebben gebouwd. De opdrachtgevers gingen bij elke student langs om te kijken wat ze hadden gebouwd. Bij iedereen waren ze enthousiast over het eindresultaat. 
 
 Daarna hebben we een kleine pauze genomen en zijn we met zijn allen gaan kijken naar de project board om nieuwe user stories toe te voegen. Samen met de  opdrachtgevers hebben we gekeken wat de nieuwe user stories precies inhielden en hebben de studenten een nieuwe user stort uitgekozen om aan te gaan werken.
+
+
+# Vrijdag Wrapup - 2 december 2022
+
+Vandaag was de wrapup voor sprint 4. De opdrachtgevers van OBA kwamen langs in onze ruimte om te zien waar de studenten aan hebben gewerkt afgelopen sprint. Eén voor één lieten de studenten zien hoe ver ze met een bepaald user story zijn gekomen. En kregen ze feedback op hun werk van de opdrachtgevers. Aan het eind moesten de studenten een nieuwe user story uitkiezen of ervoor kiezen om door te werken aan dezelfde user story. Ik heb hierbij begeleid. Ik heb laten zien welke user stories er zijn voor de sprint 5.   

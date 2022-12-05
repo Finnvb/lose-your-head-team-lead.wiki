@@ -17,6 +17,8 @@ Ik heb maandag een standup gehouden met de meeste mensen van OBA die aanwezig wa
 
 # Woensdag Standup - 12 oktober 2022
 
+Woensdag heb ik een rondje gelopen langs de studenten van OBA en gevraagd naar de voortgang van hun project en of ze ergens tegen aan liepen. Ze zijn een stuk verder opgeschoten vergeleken met maandag als het om code gaat. Ik heb ze daarna met rust gelaten zodat ze verder kunnen werken.
+
 # Vrijdag Wrapup - 14 oktober 2022
 
 Vandaag kwamen de opdrachtgevers van OBA langs om te kijken naar het eindresultaat van de eerstejaarsstudenten. We hadden de pingpong ruimte overgenomen en daar alle laptops klaargezet in een cirkel zodat de studenten konden laten zien wat ze hebben gebouwd. De opdrachtgevers gingen bij elke student langs om te kijken wat ze hadden gebouwd. Bij iedereen waren ze enthousiast over het eindresultaat. 

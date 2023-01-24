@@ -29,3 +29,25 @@ Daarna hebben we een kleine pauze genomen en zijn we met zijn allen gaan kijken 
 # Vrijdag Wrapup - 2 december 2022
 
 Vandaag was de wrapup voor sprint 4. De opdrachtgevers van OBA kwamen langs in onze ruimte om te zien waar de studenten aan hebben gewerkt afgelopen sprint. Eén voor één lieten de studenten zien hoe ver ze met een bepaald user story zijn gekomen. En kregen ze feedback op hun werk van de opdrachtgevers. Aan het eind moesten de studenten een nieuwe user story uitkiezen of ervoor kiezen om door te werken aan dezelfde user story. Ik heb hierbij begeleid. Ik heb laten zien welke user stories er zijn voor de sprint 5.   
+
+
+
+##FDND Agency 
+
+FDND Agency is een website waarmee je een overzicht krijgt van al het studentenwerk van eerste- en tweedejaarsstudenten. Per opdrachtgever vind je alle links naar relevante projecten van bepaalde sprints. Het studentenwerk van de studenten van Oba heb ik door middel van Hygraph gepost naar [FDND Agency](https://fdnd-agency.netlify.app/mijn-oba).
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/214275893-70d2311a-23df-4752-8b76-9b01d54f932a.png)
+
+
+## Feedback
+
+Hieronder staan een paar screenshots van issues die ik heb ingeschoten bij eerstejaarsstudenten.
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/214276595-57e5fee0-1b3d-4c5a-84ba-2456fcb27060.png)
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/214276684-181b891e-8840-45a0-a196-02cd673d49e9.png)
+
+![afbeelding](https://user-images.githubusercontent.com/26089533/214276994-0155a16e-c54e-45c3-bc94-47b5b536f15a.png)
+
+
+

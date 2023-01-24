@@ -32,7 +32,7 @@ Vandaag was de wrapup voor sprint 4. De opdrachtgevers van OBA kwamen langs in o
 
 
 
-##FDND Agency 
+## FDND Agency 
 
 FDND Agency is een website waarmee je een overzicht krijgt van al het studentenwerk van eerste- en tweedejaarsstudenten. Per opdrachtgever vind je alle links naar relevante projecten van bepaalde sprints. Het studentenwerk van de studenten van Oba heb ik door middel van Hygraph gepost naar [FDND Agency](https://fdnd-agency.netlify.app/mijn-oba).
 
